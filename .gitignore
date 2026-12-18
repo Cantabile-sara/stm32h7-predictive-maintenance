@@ -1,0 +1,36 @@
+# ===== 编译产物 =====
+**/build*/
+*.o
+*.d
+*.lst
+*.su
+*.elf
+*.hex
+*.bin
+*.map
+*.axf
+*.crc
+*.cycp
+
+# ===== IDE / 工具 =====
+Debug/
+Release/
+Objects/
+Listings/
+.idea/
+.vscode/
+*.code-workspace
+.cursor/
+__pycache__/
+*.pyc
+
+# ===== 系统 =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+*~
+*.swp
+
+# ===== 日志 =====
+*.log
+JLinkLog.txt
